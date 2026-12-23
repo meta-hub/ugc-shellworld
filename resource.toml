@@ -1,12 +1,12 @@
 dependencies = ["map"]
 
 [resource]
-description = "The story's world without the story: shops that serve and sell everything, their cashiers, and a bank account for every player. For a Base world: set Settings > World to Base (server.toml [game] script = \"story\", save = \"new\"); comes with the Map mod. Does nothing in Story mode or an empty world. Edit config.lua to change what it switches on."
-version = "0.2.1"
+description = "The story's world without the story: shops that serve and sell everything, their cashiers, and a bank account for every player. For a Base world: set Settings > World to Base (server.toml [game] script = \"story\", save = \"new\", block_scripts = true); comes with the Map mod. Does nothing in any other start. Edit config.lua to change what it switches on."
+version = "0.2.2"
 
 [scripts]
 client = ["config.lua", "client.lua"]
 
-# The shops' story script, which a new game starts only when a resource asks.
+# The shops' story script, which a blocked start lets start only when a resource asks.
 [game]
 story_scripts = ["worldshops"]

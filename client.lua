@@ -1,7 +1,8 @@
 -- The shell world (N260, ADR 0036): what makes a Base world work (the story
--- script on a new game), from the live options in Progress. In Story mode or an
--- empty world it does nothing: the bundled save has all of it already, and an
--- empty world has no story systems to switch on.
+-- script on a new game, its scripts blocked), from the live options in
+-- Progress. In any other start it does nothing: with the story's own scripts
+-- running they switch all of it on as the story goes, and an empty world has
+-- no story systems to switch on.
 
 local function try(what, f, ...)
     local done, err = pcall(f, ...)
@@ -20,8 +21,9 @@ end
 
 Thread.spawn(function()
     local start = gameStart()
-    if start.script ~= "story" or start.save ~= "new" then
-        Log.info(("not a Base world (%s, %s): nothing to do"):format(start.script, start.save))
+    if start.script ~= "story" or start.save ~= "new" or not start.block_scripts then
+        Log.info(("not a Base world (%s, %s, %s): nothing to do"):format(
+            start.script, start.save, start.block_scripts and "blocked" or "not blocked"))
         return
     end
 
