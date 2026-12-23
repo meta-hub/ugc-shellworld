@@ -1,0 +1,6 @@
+[resource]
+description = "The story's world without the story, for servers with [game] start = \"shell\": shops that serve and sell everything, their cashiers, and a bank account for every player. Does nothing in a save or empty start. Edit config.lua to change what it switches on."
+version = "0.1.0"
+
+[scripts]
+client = ["config.lua", "client.lua"]
