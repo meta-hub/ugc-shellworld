@@ -1,10 +1,10 @@
--- The story shell (N260): what makes a shell start's world work, from the live
+-- The shell world (N260, ADR 0036): what makes a base start's world work, from the live
 -- options in Progress. In a save or empty start it does nothing: a save has all
 -- of it already, and an empty world has no story systems to switch on.
 
 local ok, start = pcall(Game.start)
-if not ok or start ~= "shell" then
-    Log.info(("not a shell start (%s): nothing to do"):format(ok and start or tostring(start)))
+if not ok or start ~= "base" then
+    Log.info(("not a base start (%s): nothing to do"):format(ok and start or tostring(start)))
     return
 end
 
