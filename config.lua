@@ -11,7 +11,7 @@ CONFIG = {
     -- more its first step turns off (found in the shell tests, 2026-12-22).
     keepGroups = { "shops", 0x1458B7E2, 0xC0755247, 0x573A3700, 0x57454DB2, 0x83878E8D },
     -- Persistent characters kept switched on: the shops' cashiers. The story
-    -- scripts that switch them on don't run in a shell.
+    -- scripts that switch them on don't run on a new game.
     characters = { 0x0DAAC052 },
     -- Every player gets a bank account: the game's shops charge $1,000 and more
     -- to it, and a new game's character (or a ped the server made) has none.
