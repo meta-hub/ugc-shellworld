@@ -2,7 +2,7 @@ dependencies = ["map"]
 
 [resource]
 description = "The story's world without the story: shops that serve and sell everything, their cashiers, and a bank account for every player. Set Settings > World to Shell (server.toml [game] start = \"shell\"); comes with the Map mod. Does nothing in story mode or an empty world. Edit config.lua to change what it switches on."
-version = "0.1.0"
+version = "0.1.1"
 
 [scripts]
 client = ["config.lua", "client.lua"]
